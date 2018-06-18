@@ -1,7 +1,7 @@
 ### Welcome to the WebProject wiki!
 
-* > [Task#1：组队以及队员信息](www.baidu.com)
-* > `Task#2：Web项目建议书`
+* > [Task#1：组队以及队员信息](https://github.com/Weeeeeb/WebProject/wiki/Task%231-%E7%BB%84%E9%98%9F%E4%BB%A5%E5%8F%8A%E9%98%9F%E5%91%98%E4%BF%A1%E6%81%AF)
+* > [Task#2：Web项目建议书](2)
 * > `Task#3：Web项目需求规格说明书`
 * > `Task#4：Web应用建模`
 * > `Task#5：Web应用架构设计报告`
