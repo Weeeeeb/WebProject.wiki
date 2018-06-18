@@ -5,7 +5,7 @@
 * > `Task#3：Web项目需求规格说明书`
 * > [Task#4：Web应用建模](https://github.com/Weeeeeb/WebProject/blob/master/task-4/web%E5%BA%94%E7%94%A8task4.pdf)
 * > `Task#5：Web应用架构设计报告`
-* > `Task#6：Web应用设计`
+* > [Task#6：Web应用设计](https://github.com/Weeeeeb/WebProject/blob/master/task-6/task6.pdf)
 * > `Task#7：Web应用构建以及部署`
 * > `Task#8：Web应用测试`
 
