@@ -1,4 +1,5 @@
 ### Welcome to the WebProject wiki!
+### 我们的工作以task来区分，项目代码，部署环境，使用说明都在task#7目录下
 
 * > [Task#1：组队以及队员信息](https://github.com/Weeeeeb/WebProject/blob/master/task-1/task%231%E9%98%9F%E5%91%98%E4%BF%A1%E6%81%AF.pdf)
 * > [Task#2：Web项目建议书](https://github.com/Weeeeeb/WebProject/blob/master/task-2/task%232%20%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%AE%E4%B9%A6.pdf)
