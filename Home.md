@@ -7,8 +7,8 @@
 * > [Task#4：Web应用建模](https://github.com/Weeeeeb/WebProject/blob/master/task-4/Task4.pdf)
 * > [Task#5：Web应用架构设计报告](https://github.com/Weeeeeb/WebProject/blob/master/task-5/task-5.pdf)
 * > [Task#6：Web应用设计](https://github.com/Weeeeeb/WebProject/blob/master/task-6/task6.pdf)
-* > `Task#7：Web应用构建以及部署`
-* > `Task#8：Web应用测试`
+* > [Task#7：Web应用构建以及部署](https://github.com/Weeeeeb/WebProject/tree/master/task-7)
+* > [Task#8：Web应用测试]()
 
 
 
